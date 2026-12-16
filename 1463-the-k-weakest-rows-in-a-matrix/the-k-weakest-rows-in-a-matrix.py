@@ -6,13 +6,13 @@ class Solution:
             row=mat[i]
             left=0
             right=len(row)-1
-            count=len(row)
+            count=0
             while(left<=right):
                 mid=(left+right)//2
                 if(row[mid]==1):
+                    count=mid+1
                     left=mid+1
                 else:
-                    count=mid
                     right=mid-1
             lst.append([count,i])
         lst.sort()
